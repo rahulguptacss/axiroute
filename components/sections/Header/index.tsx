@@ -79,9 +79,9 @@ export default function Header({ data }: { data: HeaderData }) {
 
   return (
     <>
-      {/* 1. Top Utility Information Bar (Deep Forest Teal matching Axiroute logo) */}
+      {/* 1. Top Utility Information Bar (Hidden on mobile; shown md+) */}
       {data.top_bar && (
-        <div className="relative z-40 bg-[#062b2c] text-slate-200 text-xs py-2 sm:py-2.5 px-4 sm:px-6 lg:px-8 border-b border-[#bf9568]/20">
+        <div className="hidden md:block relative z-40 bg-[#062b2c] text-slate-200 text-xs py-2.5 px-4 sm:px-6 lg:px-8 border-b border-[#bf9568]/20">
           <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
             {/* Left: Contact Info */}
             <div className="flex items-center gap-4 sm:gap-6">

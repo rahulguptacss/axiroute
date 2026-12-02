@@ -178,7 +178,7 @@ export default function Services({ data }: { data: ServicesSectionData }) {
               type="button"
               onClick={nextSlide}
               aria-label={data.slider?.next_aria}
-              className="w-10 h-10 rounded-full bg-[#094041] border border-[#094041] text-white hover:bg-[#a26c3c] hover:border-[#a26c3c] flex items-center justify-center shadow-md transition-all duration-200 active:scale-95 cursor-pointer"
+              className="w-10 h-10 rounded-full bg-white border border-[#094041]/15 text-[#094041] hover:bg-[#094041] hover:text-white hover:border-[#094041] flex items-center justify-center shadow-sm transition-all duration-200 active:scale-95 cursor-pointer"
             >
               <ChevronRight className="w-5 h-5" />
             </button>
@@ -295,7 +295,7 @@ export default function Services({ data }: { data: ServicesSectionData }) {
                     onClick={() => goToSlide(dotIdx)}
                     aria-label={item.title}
                     className={`relative h-2.5 rounded-full transition-all duration-300 overflow-hidden cursor-pointer ${
-                      isActive ? 'w-10 bg-[#094041]/20' : 'w-2.5 bg-[#094041]/20 hover:bg-[#bf9568]'
+                      isActive ? 'w-6 bg-[#094041]/25' : 'w-2.5 bg-[#094041]/20 hover:bg-[#bf9568]'
                     }`}
                   >
                     {isActive && (

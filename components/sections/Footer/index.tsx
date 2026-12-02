@@ -63,6 +63,9 @@ function getLogisticsIcon(icon: string) {
 export default function Footer({ data }: { data: FooterData }) {
   const handleScroll = (href: string) => {
     gsapScrollTo(href, 76, 1.0);
+    if (typeof window !== 'undefined' && href.startsWith('#')) {
+      window.history.replaceState(null, '', href);
+    }
   };
 
   return (
@@ -136,13 +139,17 @@ export default function Footer({ data }: { data: FooterData }) {
             <ul className="grid grid-cols-2 gap-x-6 sm:gap-x-8 gap-y-2">
               {data.links.map((link, idx) => (
                 <li key={idx}>
-                  <button
-                    onClick={() => handleScroll(link.href)}
+                  <a
+                    href={link.href}
+                    onClick={(e) => {
+                      e.preventDefault();
+                      handleScroll(link.href);
+                    }}
                     className="text-xs sm:text-sm text-slate-300 hover:text-[#d4aa7d] transition-colors cursor-pointer text-left flex items-center gap-1.5 group"
                   >
                     <ChevronRight className="w-3 h-3 text-[#bf9568]/70 group-hover:text-[#d4aa7d] group-hover:translate-x-0.5 transition-all shrink-0" />
                     <span>{link.name}</span>
-                  </button>
+                  </a>
                 </li>
               ))}
             </ul>
@@ -163,7 +170,7 @@ export default function Footer({ data }: { data: FooterData }) {
                 <Phone className="w-4 h-4 text-[#bf9568] shrink-0" />
                 <a
                   href={data.phone_href}
-                  className="hover:text-[#d4aa7d] transition-colors font-bold text-white"
+                  className="hover:text-[#d4aa7d] transition-colors"
                 >
                   {data.phone}
                 </a>
@@ -213,6 +220,19 @@ export default function Footer({ data }: { data: FooterData }) {
         <div className="pt-4 flex flex-col-reverse sm:flex-row items-center justify-between gap-3">
           <p className="text-xs text-slate-400 text-center sm:text-left">
             {data.copyright}
+            {data.powered_by && (
+              <>
+                {' '}
+                <a
+                  href={data.powered_by.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[#d4aa7d] hover:text-white underline-offset-4 hover:underline font-medium transition-colors"
+                >
+                  {data.powered_by.name}
+                </a>
+              </>
+            )}
           </p>
 
           <div className="flex items-center gap-2.5">

@@ -57,9 +57,6 @@ export default function Process({ data }: { data: ProcessSectionData }) {
               transition={{ duration: 0.5, delay: idx * 0.1 }}
               className="relative bg-white rounded-2xl p-6 sm:p-7 border border-[#094041]/12 shadow-[0_4px_20px_rgba(9,64,65,0.04)] hover:shadow-[0_20px_40px_rgba(9,64,65,0.12)] hover:border-[#bf9568]/50 hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between overflow-hidden group"
             >
-              {/* Top Accent Stripe on Hover */}
-              <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#094041] via-[#a26c3c] to-[#bf9568] scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left" />
-
               {/* Big Watermark Step Number in Background */}
               <span className="text-7xl sm:text-8xl font-black text-[#094041]/[0.06] group-hover:text-[#a26c3c]/15 transition-colors duration-300 absolute -top-3 right-3 select-none pointer-events-none">
                 {item.step}

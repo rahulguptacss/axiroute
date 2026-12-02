@@ -60,6 +60,7 @@ export interface FooterData {
   support_links?: LinkType[];
   socials: LinkType[];
   copyright: string;
+  powered_by?: LinkType;
   features_strip?: FooterLogisticsFeature[];
   newsletter?: FooterNewsletter;
   certifications?: string[];

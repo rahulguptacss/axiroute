@@ -126,7 +126,11 @@
           "icon": "instagram"
         }
       ],
-      "copyright": "Copyright © 2026. All rights reserved. Powered by Lestow",
+      "copyright": "Copyright © 2026. All rights reserved. Powered by",
+      "powered_by": {
+        "name": "Lestow",
+        "href": "https://lestow.com/"
+      },
       "features_strip": [
         {
           "icon": "plane",

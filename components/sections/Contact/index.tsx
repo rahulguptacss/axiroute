@@ -139,9 +139,16 @@ export default function Contact({ data }: { data: ContactSectionData }) {
                     <Phone className="w-4 h-4 text-[#bf9568]/80 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
                     <input
                       type="tel"
+                      inputMode="numeric"
+                      pattern="[0-9]*"
                       required
                       value={formData.phone}
-                      onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                      onChange={(e) =>
+                        setFormData({
+                          ...formData,
+                          phone: e.target.value.replace(/\D/g, ''),
+                        })
+                      }
                       placeholder={data.form.phone_placeholder}
                       className="w-full pl-10 pr-3.5 py-2.5 rounded-lg bg-[#041d1e]/85 border border-[#165556] text-xs sm:text-sm text-white placeholder-slate-400 focus:outline-none focus:border-[#bf9568] transition-colors"
                     />
