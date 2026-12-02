@@ -1,0 +1,602 @@
+{
+  "common": {
+    "Header": {
+      "logo_text": "Axiroute",
+      "logo": "/logo/logo.webp",
+      "top_bar": {
+        "address": "123 Education Lane, New York, NY 10001",
+        "phone": "+100000000000",
+        "phone_href": "tel:+100000000000",
+        "email": "info@xyz.com",
+        "email_href": "mailto:info@xyz.com",
+        "hours": "Mon - Sat: 8:00 AM - 7:00 PM"
+      },
+      "links": [
+        {
+          "name": "Home",
+          "href": "#home"
+        },
+        {
+          "name": "About Us",
+          "href": "#about"
+        },
+        {
+          "name": "Services",
+          "href": "#services"
+        },
+        {
+          "name": "Why Choose Us",
+          "href": "#why-choose-us"
+        },
+        {
+          "name": "Team",
+          "href": "#team"
+        },
+        {
+          "name": "Process",
+          "href": "#process"
+        },
+        {
+          "name": "Testimonials",
+          "href": "#testimonials"
+        },
+        {
+          "name": "Contact",
+          "href": "#contact"
+        },
+        {
+          "name": "FAQ",
+          "href": "#faq"
+        }
+      ],
+      "button_text": "Get a Quote",
+      "button_href": "#contact",
+      "phone": "+100000000000",
+      "phone_href": "tel:+100000000000",
+      "menu_toggle_aria": "Toggle navigation menu"
+    },
+    "Footer": {
+      "logo_text": "Axiroute",
+      "logo": "/logo/logo.webp",
+      "description": "Connecting global commerce through intelligent multi-modal freight forwarding, secure warehousing, and rapid supply chain execution.",
+      "address": "123 Education Lane, New York, NY 10001",
+      "phone": "+100000000000",
+      "phone_href": "tel:+100000000000",
+      "email": "info@xyz.com",
+      "email_href": "mailto:info@xyz.com",
+      "hours": "Mon - Sat: 8:00 AM - 7:00 PM EST",
+      "quick_links_title": "Quick Links",
+      "links": [
+        {
+          "name": "Home",
+          "href": "#home"
+        },
+        {
+          "name": "About Us",
+          "href": "#about"
+        },
+        {
+          "name": "Services",
+          "href": "#services"
+        },
+        {
+          "name": "Why Choose Us",
+          "href": "#why-choose-us"
+        },
+        {
+          "name": "Team",
+          "href": "#team"
+        },
+        {
+          "name": "Process",
+          "href": "#process"
+        },
+        {
+          "name": "Testimonials",
+          "href": "#testimonials"
+        },
+        {
+          "name": "Contact",
+          "href": "#contact"
+        },
+        {
+          "name": "FAQ",
+          "href": "#faq"
+        }
+      ],
+      "socials": [
+        {
+          "name": "LinkedIn",
+          "href": "https://linkedin.com",
+          "icon": "linkedin"
+        },
+        {
+          "name": "Twitter",
+          "href": "https://twitter.com",
+          "icon": "twitter"
+        },
+        {
+          "name": "Facebook",
+          "href": "https://facebook.com",
+          "icon": "facebook"
+        },
+        {
+          "name": "Instagram",
+          "href": "https://instagram.com",
+          "icon": "instagram"
+        }
+      ],
+      "copyright": "Copyright © 2026. All rights reserved. Powered by Lestow",
+      "features_strip": [
+        {
+          "icon": "plane",
+          "title": "Air Freight Charter",
+          "description": "Expedited priority charters across 150+ international trade hubs"
+        },
+        {
+          "icon": "ship",
+          "title": "Ocean Container Cargo",
+          "description": "FCL & LCL consolidated sea cargo orchestration worldwide"
+        },
+        {
+          "icon": "truck",
+          "title": "Interstate Ground Fleet",
+          "description": "Modern linehaul fleet with continuous GPS telematics tracking"
+        },
+        {
+          "icon": "shield-check",
+          "title": "100% Insured Freight",
+          "description": "Comprehensive all-risk bill of lading coverage & SLA guarantee"
+        }
+      ],
+      "certifications": [
+        "IATA Cargo Agent",
+        "FMC Licensed Carrier",
+        "ISO 9001:2015 Certified",
+        "C-TPAT Tier 3 Security"
+      ],
+      "telematics_badge": "LIVE FLEET TELEMATICS — 89+ HUBS ACTIVE",
+      "contact_title": "Operations Contact",
+      "compliance_title": "Global Forwarding Compliance:"
+    },
+    "BackToTop": {
+      "aria_label": "Back to top"
+    }
+  },
+  "categories": {
+    "Logistics": {
+      "templateComponents": {
+        "template-1": {
+          "pages": {
+            "home": {
+              "title": "Home",
+              "pageName": "Home",
+              "metadata": {
+                "title": "Axiroute | Reliable Logistics & Cargo Services",
+                "description": "Connecting global businesses with reliable freight forwarding, road transport, ocean cargo, air express, and warehouse distribution."
+              },
+              "components": [
+                {
+                  "key": "HeroSection",
+                  "component": "Hero"
+                },
+                {
+                  "key": "AboutSection",
+                  "component": "About"
+                },
+                {
+                  "key": "ServicesSection",
+                  "component": "Services"
+                },
+                {
+                  "key": "WhyChooseSection",
+                  "component": "WhyChooseUs"
+                },
+                {
+                  "key": "TeamSection",
+                  "component": "Team"
+                },
+                {
+                  "key": "ProcessSection",
+                  "component": "Process"
+                },
+                {
+                  "key": "TestimonialsSection",
+                  "component": "Testimonials"
+                },
+                {
+                  "key": "ContactSection",
+                  "component": "Contact"
+                },
+                {
+                  "key": "FaqSection",
+                  "component": "Faq"
+                }
+              ]
+            }
+          },
+          "sections": {
+            "hero": {
+              "id": "home",
+              "eyebrow": "GLOBAL LOGISTICS SOLUTIONS",
+              "title_start": "Reliable Logistics",
+              "title_highlight": "& Cargo",
+              "description": "Connecting businesses worldwide with seamless transportation, freight and supply chain solutions.",
+              "primary_button_text": "All Services",
+              "primary_button_href": "#services",
+              "secondary_button_text": "Call for Support",
+              "secondary_button_href": "tel:+100000000000",
+              "hotline": "+100000000000",
+              "hotline_label": "Call Us Now",
+              "image": "/img/hero-logistics.webp",
+              "stats": [
+                {
+                  "value": "99.8%",
+                  "label": "On-Time Dispatch"
+                },
+                {
+                  "value": "150+",
+                  "label": "Global Trade Ports"
+                },
+                {
+                  "value": "24/7",
+                  "label": "Live GPS Tracking"
+                }
+              ],
+              "title_end": "Services"
+            },
+            "about": {
+              "id": "about",
+              "eyebrow": "— ABOUT OUR COMPANY —",
+              "title": "We Provide a Full Range of",
+              "title_highlight": "Logistics Solutions",
+              "description": "With over a decade of operational excellence, Axiroute delivers frictionless freight forwarding, custom warehousing, and cross-border customs clearing tailored to enterprise scale.",
+              "checklist": [
+                "On-Time Delivery & SLA Guarantee",
+                "Certified Global Multimodal Forwarding",
+                "Advanced Climate-Controlled Warehousing"
+              ],
+              "action_button_text": "Learn Our Expert Flow",
+              "action_button_href": "#process",
+              "stat_badge": {
+                "number": "89+",
+                "label": "Global Distribution Hubs"
+              },
+              "image_primary": "/img/about-analyst.webp",
+              "image_secondary": "/img/about-worker.webp"
+            },
+            "services": {
+              "id": "services",
+              "eyebrow": "COMPREHENSIVE LOGISTICS",
+              "title": "Comprehensive",
+              "title_highlight": "Logistics Solutions",
+              "subtitle": "End-to-end freight shipping and temperature-monitored storage designed for maximum velocity and zero loss.",
+              "button_text": "Request Custom Quote",
+              "button_href": "#contact",
+              "cta_title": "Need a tailored multi-modal freight plan?",
+              "cta_subtitle": "Our route architects design dedicated air, sea, and land corridors for your cargo.",
+              "items": [
+                {
+                  "id": "s-1",
+                  "number": "01",
+                  "title": "International Shipping",
+                  "description": "Cross-border ocean and air freight orchestration connecting major ports across 85+ countries.",
+                  "icon": "ship",
+                  "tag": "Global Transit",
+                  "image": "/img/service-featured-truck.webp",
+                  "highlights": [
+                    "85+ Global Ports",
+                    "FCL & LCL Options"
+                  ],
+                  "link_text": "Book Global Freight",
+                  "link_href": "#contact"
+                },
+                {
+                  "id": "s-2",
+                  "number": "02",
+                  "title": "Air Freight Forwarding",
+                  "description": "High-priority, time-critical air express delivery with dedicated charter space.",
+                  "icon": "plane",
+                  "tag": "Express Air",
+                  "image": "/img/service-air.webp",
+                  "highlights": [
+                    "Priority Charters",
+                    "Door-to-Airport"
+                  ],
+                  "link_text": "Reserve Air Cargo",
+                  "link_href": "#contact"
+                },
+                {
+                  "id": "s-3",
+                  "number": "03",
+                  "title": "Warehousing & Storage",
+                  "description": "Secure, automated multi-tier storage facilities with barcode management and pick-and-pack fulfillment.",
+                  "icon": "warehouse",
+                  "tag": "Smart Storage",
+                  "image": "/img/service-warehouse.webp",
+                  "highlights": [
+                    "Climate Monitored",
+                    "Real-Time WMS"
+                  ],
+                  "link_text": "Explore Warehousing",
+                  "link_href": "#contact"
+                },
+                {
+                  "id": "s-4",
+                  "number": "04",
+                  "title": "Network Transportation",
+                  "description": "Interstate full-truckload (FTL) and less-than-truckload (LTL) modern fleet distribution.",
+                  "icon": "truck",
+                  "tag": "Ground Fleet",
+                  "image": "/img/service-truck.webp",
+                  "highlights": [
+                    "FTL & LTL Fleet",
+                    "Live GPS Telematics"
+                  ],
+                  "link_text": "Dispatch Ground Fleet",
+                  "link_href": "#contact"
+                },
+                {
+                  "id": "s-5",
+                  "number": "05",
+                  "title": "Rail Freight Transit",
+                  "description": "Cost-effective, eco-conscious continental rail cargo solutions for heavy industrial goods.",
+                  "icon": "train",
+                  "tag": "Eco Transit",
+                  "image": "/img/service-rail.webp",
+                  "highlights": [
+                    "Heavy Bulk Cargo",
+                    "Low Carbon Routes"
+                  ],
+                  "link_text": "Plan Rail Transit",
+                  "link_href": "#contact"
+                },
+                {
+                  "id": "s-6",
+                  "number": "06",
+                  "title": "Supply Chain Integration",
+                  "description": "Real-time API tracking, automated customs compliance, and inventory orchestration software.",
+                  "icon": "chain",
+                  "tag": "End-to-End",
+                  "image": "/img/service-chain.webp",
+                  "highlights": [
+                    "Customs Automation",
+                    "Live API Sync"
+                  ],
+                  "link_text": "Integrate Logistics",
+                  "link_href": "#contact"
+                }
+              ],
+              "slider": {
+                "prev_aria": "Previous service",
+                "next_aria": "Next service",
+                "interval_ms": 4000
+              }
+            },
+            "why_choose_us": {
+              "id": "why-choose-us",
+              "eyebrow": "— WHY CHOOSE AXIROUTE —",
+              "title": "Cost-Effective",
+              "title_highlight": "Logistics Services",
+              "subtitle": "We combine cutting-edge telematics with experienced ground operators to protect your margins and eliminate transit delays.",
+              "image": "/img/why-choose-smart.webp",
+              "badge_title": "Modern Businesses",
+              "badge_highlight": "Smart Logistics",
+              "badge_description": "Leveraging AI route optimization and dedicated dispatch teams to ensure 99.8% on-schedule arrivals.",
+              "features": [
+                {
+                  "icon": "map-pin",
+                  "title": "Real-time GPS Tracking",
+                  "description": "Instant cargo status updates, temperature telemetry, and automated delivery notifications."
+                },
+                {
+                  "icon": "shield-check",
+                  "title": "Safety Guaranteed",
+                  "description": "100% insured freight protocols with specialized shock-absorbent handling and seal verification."
+                },
+                {
+                  "icon": "headphones",
+                  "title": "24/7 Customer Service",
+                  "description": "Direct access to senior freight coordinators ready to assist your dispatch team round-the-clock."
+                },
+                {
+                  "icon": "clock",
+                  "title": "Reliable & Flexible",
+                  "description": "Dynamic route re-scheduling and priority customs lane clearance to avoid supply bottlenecks."
+                }
+              ]
+            },
+            "team": {
+              "id": "team",
+              "eyebrow": "— OUR EXPERTS —",
+              "title": "Meet Our Expert",
+              "title_highlight": "Team",
+              "subtitle": "Our licensed logistics directors, freight forwarders, and supply chain managers bring decades of international transport experience.",
+              "members": [
+                {
+                  "name": "David Carter",
+                  "role": "Global Operations Director",
+                  "image": "/img/team-1.webp",
+                  "experience": "14+ Years Exp."
+                },
+                {
+                  "name": "Emily Richards",
+                  "role": "Air & Ocean Freight Lead",
+                  "image": "/img/team-2.webp",
+                  "experience": "11+ Years Exp."
+                },
+                {
+                  "name": "John Henderson",
+                  "role": "Fleet & Dispatch Specialist",
+                  "image": "/img/team-3.webp",
+                  "experience": "9+ Years Exp."
+                },
+                {
+                  "name": "Marcus Vance",
+                  "role": "Supply Chain Strategist",
+                  "image": "/img/team-4.webp",
+                  "experience": "12+ Years Exp."
+                }
+              ]
+            },
+            "process": {
+              "id": "process",
+              "eyebrow": "— HOW IT WORKS —",
+              "title": "A Simple & Reliable",
+              "title_highlight": "Process",
+              "subtitle": "From initial shipment booking to final doorstep delivery in 4 clear, verified stages.",
+              "steps": [
+                {
+                  "step": "01",
+                  "icon": "laptop",
+                  "title": "Book Shipment",
+                  "description": "Provide your cargo specifications, pickup location, destination, and select your preferred transit velocity.",
+                  "tag": "Instant Rate Booking"
+                },
+                {
+                  "step": "02",
+                  "icon": "package",
+                  "title": "Prepare Cargo",
+                  "description": "Our certified handling crew securely inspects, barcodes, and palletizes your goods for multi-modal protection.",
+                  "tag": "Cargo Palletizing"
+                },
+                {
+                  "step": "03",
+                  "icon": "truck",
+                  "title": "Transport & Track",
+                  "description": "Your cargo moves via high-speed freight with continuous live telematics monitoring and proactive updates.",
+                  "tag": "Live Telematics Track"
+                },
+                {
+                  "step": "04",
+                  "icon": "check-circle",
+                  "title": "Final Delivery",
+                  "description": "Safe, punctual arrival at the designated receiving dock, signed off with digital bill of lading verification.",
+                  "tag": "Digital Bill of Lading"
+                }
+              ]
+            },
+            "testimonials": {
+              "id": "testimonials",
+              "eyebrow": "— TESTIMONIALS —",
+              "title": "What Our Clients",
+              "title_highlight": "Say",
+              "subtitle": "Read authentic reviews from enterprise procurement managers and supply chain officers.",
+              "items": [
+                {
+                  "name": "Andrew Turner",
+                  "role": "Operations VP, Nexa Retail",
+                  "rating": 5,
+                  "quote": "Axiroute streamlined our entire supply line across 4 continents. Their live GPS dashboard and zero-delay record saved our peak quarter millions.",
+                  "avatar": "/img/avatar-daniel.webp"
+                },
+                {
+                  "name": "Emily Carter",
+                  "role": "Supply Chain Head, Apex Auto",
+                  "rating": 5,
+                  "quote": "The expedited air charter delivered our critical factory components overnight. Axiroute is unquestionably the most dependable logistics team in the industry.",
+                  "avatar": "/img/avatar-emily.webp"
+                },
+                {
+                  "name": "Daniel Stevens",
+                  "role": "Procurement Lead, Global Tech",
+                  "rating": 5,
+                  "quote": "Flawless customs clearance and immaculate freight handling every single time. Their 24/7 dedicated dispatch team gives our executive board complete peace of mind.",
+                  "avatar": "/img/avatar-michael.webp"
+                }
+              ],
+              "prev_aria": "Previous testimonial",
+              "next_aria": "Next testimonial"
+            },
+            "contact": {
+              "id": "contact",
+              "eyebrow": "— CONTACT US —",
+              "title": "Let's Discuss Your",
+              "title_highlight": "Logistics Needs",
+              "subtitle": "Get an immediate quote or consult with our freight engineers on route optimization and freight cost reductions.",
+              "form": {
+                "badge": "FREIGHT QUOTE DESK",
+                "sla_badge": "< 60 Min SLA",
+                "title": "Request a Freight Quote",
+                "subtitle": "Select your freight mode & route for an instant shipping estimate.",
+                "first_name_placeholder": "Full Name",
+                "last_name_placeholder": "Company Name",
+                "phone_placeholder": "Phone Number",
+                "email_placeholder": "Work Email",
+                "origin_placeholder": "Origin (City / Port)",
+                "destination_placeholder": "Destination (City / Port)",
+                "service_placeholder": "Select Freight Service",
+                "message_placeholder": "Cargo weight, container size, or pallet notes...",
+                "submit_button": "Get Instant Quote",
+                "success_title": "Quote Request Dispatched",
+                "success_message": "Thank you! A senior freight coordinator will send your customized rate quote within 60 minutes.",
+                "service_options": [
+                  "International Air Freight",
+                  "Ocean Container Shipping",
+                  "Full Truckload (FTL) Ground",
+                  "Intermodal Rail Cargo",
+                  "Warehousing & Fulfillment",
+                  "Customs Brokerage"
+                ]
+              },
+              "info": {
+                "phone": "+100000000000",
+                "phone_href": "tel:+100000000000",
+                "phone_title": "Call Us Now",
+                "email": "info@xyz.com",
+                "email_href": "mailto:info@xyz.com",
+                "email_title": "Email Us",
+                "address": "123 Education Lane, New York, NY 10001",
+                "address_title": "Our Office",
+                "hours": "Mon - Sat: 8:00 AM - 7:00 PM EST",
+                "badges": [
+                  {
+                    "label": "Fast Response",
+                    "text": "< 60 Min Quote"
+                  },
+                  {
+                    "label": "24/7 Live Support",
+                    "text": "Continuous Dispatch"
+                  },
+                  {
+                    "label": "Global Access",
+                    "text": "89+ Trade Hubs"
+                  }
+                ]
+              }
+            },
+            "faq": {
+              "id": "faq",
+              "eyebrow": "FAQS",
+              "title": "Frequently Asked",
+              "title_highlight": "Questions",
+              "subtitle": "Clear information regarding booking, customs clearance, freight insurance, and delivery schedules.",
+              "items": [
+                {
+                  "question": "What areas and regions does Axiroute cover?",
+                  "answer": "We provide end-to-end multi-modal freight services globally, spanning major trade lanes across North America, Europe, Asia-Pacific, Latin America, and the Middle East with 89+ localized distribution hubs."
+                },
+                {
+                  "question": "How can I track my freight shipment in real-time?",
+                  "answer": "Every shipment receives a unique tracking manifest code. You can monitor temperature, real-time GPS coordinates, estimated transit milestones, and port customs status via our 24/7 online portal or SMS alerts."
+                },
+                {
+                  "question": "Do you provide customs clearance and brokerage support?",
+                  "answer": "Yes. Our in-house licensed customs brokers manage all tariff classification, import/export filings, compliance documentation, and duty payments to prevent border holdups."
+                },
+                {
+                  "question": "What insurance coverage is included with cargo shipments?",
+                  "answer": "All shipments carry standard carrier liability with optional comprehensive all-risk freight insurance covering 100% of declared invoice value against theft, damage, or extreme transit events."
+                },
+                {
+                  "question": "How quickly can expedited cargo shipments be dispatched?",
+                  "answer": "For urgent express shipments, we offer guaranteed same-day pickup and priority air charter booking with departure within 4 to 6 hours of manifest confirmation."
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
